@@ -1,2 +1,2 @@
-# MT1-LABEXAM — Online Food Ordering Web Application
+# MT1-LABEXAM — Online Food Ordering Web Application.
 
